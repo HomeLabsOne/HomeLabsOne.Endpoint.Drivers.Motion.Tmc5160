@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="App/HomeLabsOne.Endpoint.Drivers.Motion.Tmc5160.App.csproj" />
+  <Project Path="HomeLabsOne.Endpoint.Drivers.Motion.Tmc5160.csproj" />
+</Solution>

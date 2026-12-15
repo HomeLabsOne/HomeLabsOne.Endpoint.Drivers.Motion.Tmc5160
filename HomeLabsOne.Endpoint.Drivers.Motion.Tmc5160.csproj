@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="App\**" />
+    <EmbeddedResource Remove="App\**" />
+    <None Remove="App\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Core\Tmc5160.Configuration.cs" Link="Unified\Core\Tmc5160.Configuration.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Core\Tmc5160.cs" Link="Unified\Core\Tmc5160.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Reflection\Reflection.Attributes.cs" Link="Unified\Reflection\Reflection.Attributes.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.cs" Link="Unified\Register\Tmc5160.Register.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.DriverConfiguration.cs" Link="Unified\Register\Tmc5160.Register.DriverConfiguration.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.Encoder.cs" Link="Unified\Register\Tmc5160.Register.Encoder.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.MotorDriver.cs" Link="Unified\Register\Tmc5160.Register.MotorDriver.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.RampGenerator.cs" Link="Unified\Register\Tmc5160.Register.RampGenerator.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.VelocityDependentConfiguratio.cs" Link="Unified\Register\Tmc5160.Register.VelocityDependentConfiguratio.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GHIElectronics.Endpoint.Core" Version="0.5.7-preview" />
+    <PackageReference Include="GHIElectronics.Endpoint.Native" Version="0.5.7-preview" />
+    <PackageReference Include="GHIElectronics.Endpoint.Pins" Version="0.5.7-preview" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Unified\Core\" />
+    <Folder Include="Unified\" />
+    <Folder Include="Unified\Register\" />
+    <Folder Include="Unified\Reflection\" />
+  </ItemGroup>
+</Project>
