@@ -14,8 +14,8 @@
 
   <ItemGroup>
     <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Core\Tmc5160.Configuration.cs" Link="Unified\Core\Tmc5160.Configuration.cs" />
-    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Core\Tmc5160.cs" Link="Unified\Core\Tmc5160.cs" />
     <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Reflection\Reflection.Attributes.cs" Link="Unified\Reflection\Reflection.Attributes.cs" />
+    <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.ITransport.cs" Link="Unified\Core\Tmc5160.ITransport.cs" />
     <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.cs" Link="Unified\Register\Tmc5160.Register.cs" />
     <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.DriverConfiguration.cs" Link="Unified\Register\Tmc5160.Register.DriverConfiguration.cs" />
     <Compile Include="..\..\..\..\Unified\Drivers\Motion\HomeLabsOne.Unified.Drivers.Motion.Tmc5160\Register\Tmc5160.Register.Encoder.cs" Link="Unified\Register\Tmc5160.Register.Encoder.cs" />
@@ -31,9 +31,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Unified\Core\" />
-    <Folder Include="Unified\" />
-    <Folder Include="Unified\Register\" />
     <Folder Include="Unified\Reflection\" />
   </ItemGroup>
 </Project>
